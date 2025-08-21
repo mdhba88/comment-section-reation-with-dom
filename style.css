@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#imageGalleryContainer{
+    max-width: 1440px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 120px 150px 0;
+    gap: 3.75rem;
+}
+.smallImage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+/* small image one */
+.smallImageOne{
+    position: relative;
+}
+.smallImageOne img{
+    width: 100%;
+}
+.smallImageOneText{
+    position: absolute;
+    top: 0%;
+    width: 100%;
+    height: 98%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.smallImageOneText p{
+    font-family: "Noto Serif", serif;
+    font-size: 1.25rem;
+    color: white;
+}
+.smallImageOneText a{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: white;
+    background-color: transparent;
+    border-bottom: 2px solid white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* small image two */
+.smallImageTwo{
+    position: relative;
+}
+.smallImageTwo img{
+    width: 100%;
+}
+.smallImageTwoText{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 98%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.smallImageTwoText p{
+    font-family: "Noto Serif", serif;
+    font-size: 1.25rem;
+    color: white;
+}
+.smallImageTwoText a{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: white;
+    background-color: transparent;
+    border-bottom: 2px solid white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* large image */
+.largeImage{
+    position: relative;
+    width: 753px;
+}
+.largeImage div img{
+    width: 100%;
+}
+.largeImageText{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 99%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.largeImageText p{
+    font-family: "Noto Serif", serif;
+    font-size: 2.5rem;
+    color: white;
+}
+.largeImageText a{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: white;
+    background-color: transparent;
+    border-bottom: 2px solid white;
+    text-decoration: none;
+    font-size: 1.75rem;
+}

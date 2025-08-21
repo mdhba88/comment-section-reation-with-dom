@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      h1 {
+        text-align: left;
+        margin-top: 50px;
+        margin-left: 100px;
+      }
+      div {
+        margin: 100px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      p {
+        background-color: aqua;
+        border: 2px solid green;
+        border-radius: 10px;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- first test -->
+    <!-- <button onclick="onWhiteCall()">White Mode</button>
+    <button onclick="onDarkCall()">Dark Mode</button>
+    <button id="orangeMode">Orange Mode</button> -->
+
+    <!-- second test -->
+    <!-- <p id="setName">No Name</p>
+    <input id="inputName" type="text" placeholder="Your Name" />
+    <button id="upBtn" style="padding: 10px 20px">Update</button> -->
+
+    <!-- comment box creation -->
+    <section>
+      <h1>All comment hete</h1>
+      <div id="commentContainer">
+        <p class="comment">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ex, quam
+          nihil? Minima, libero pariatur temporibus veniam quo repellat fugiat,
+          neque illo recusandae quos dolorem sunt, molestiae illum itaque
+          voluptate numquam.
+        </p>
+        <p class="comment">
+          Eaque odio sint iste sunt inventore hic ipsa cupiditate molestias
+          dicta quia fugit, fugiat nobis et minus sit dolorum unde expedita
+          assumenda eius atque asperiores? Commodi molestias aspernatur illo
+          perspiciatis.
+        </p>
+        <p class="comment">
+          Consectetur aspernatur voluptate, beatae dolore veritatis
+          exercitationem ipsum rerum, porro nam doloribus natus? Vel laudantium
+          ullam sit. Dignissimos neque quibusdam temporibus suscipit expedita
+          inventore harum, voluptatum, placeat quasi obcaecati nemo.
+        </p>
+      </div>
+      <textarea
+        name=""
+        id="commentTextBox"
+        cols="30"
+        rows="10"
+        style="margin-left: 100px"
+      ></textarea>
+      <br />
+      <button
+        id="postBtn"
+        style="margin-left: 100px; padding: 10px 50px; margin-bottom: 50px"
+      >
+        Post
+      </button>
+    </section>
+
+    <script>
+      // step-1 create comment sections button
+      document.getElementById("postBtn").addEventListener("click", function () {
+        console.log("It's Work");
+        // step-2 select comment box(textarea elements)
+        const writeTextBox = document.getElementById("commentTextBox");
+        console.log(writeTextBox);
+        const newComment = writeTextBox.value;
+        console.log(newComment);
+        // optional: when write text in comment box and doing post then comment box empty
+        writeTextBox.value = "";
+
+        // step-3 select the comment box parent for setting new comments
+        const commentContainerList =
+          document.getElementById("commentContainer");
+        console.log(commentContainerList);
+
+        // step-4 create new comment element
+        const createNewElement = document.createElement("p");
+        createNewElement.classList.add("comment");
+        createNewElement.innerText = newComment;
+
+        // step-5 connect create new element to parent container using appendChild
+        commentContainerList.appendChild(createNewElement);
+      });
+    </script>
+  </body>
+</html>
